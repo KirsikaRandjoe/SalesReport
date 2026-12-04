@@ -3,10 +3,30 @@
 > A Power BI demo project analysing sales, profitability and budget performance across the Baltic markets.
 > All data in this repository is **artificial** and created for portfolio purposes.
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square)
+<table>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/KirsikaRandjoe/KirsikaRandjoe/main/icons/power-bi.svg" width="40" height="40" alt="Power BI"><br>
+      <sub><b>Power BI</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/KirsikaRandjoe/KirsikaRandjoe/main/icons/power-query.svg" width="40" height="40" alt="Power Query"><br>
+      <sub><b>Power Query</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/KirsikaRandjoe/KirsikaRandjoe/main/icons/dax.svg" width="40" height="40" alt="DAX"><br>
+      <sub><b>DAX</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/KirsikaRandjoe/KirsikaRandjoe/main/icons/sql-server.svg" width="40" height="40" alt="SQL"><br>
+      <sub><b>SQL</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/KirsikaRandjoe/KirsikaRandjoe/main/icons/excel.svg" width="40" height="40" alt="Excel"><br>
+      <sub><b>Excel</b></sub>
+    </td>
+  </tr>
+</table>
 
 ## Business Questions
 
