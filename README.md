@@ -1,7 +1,7 @@
 # Sales Performance Analysis
 
 > A Power BI demo project analysing sales, profitability and budget performance across the Baltic markets.
-> All data in this repository is **artificial** and created for portfolio purposes.
+> All data in this repository is **artificial** and created for portfolio purposes. Test muudatus.
 
 <table>
   <tr>
